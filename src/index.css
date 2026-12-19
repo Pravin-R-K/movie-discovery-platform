@@ -1,0 +1,253 @@
+/* ==============================
+   Global Styles
+================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  background-color: #0f0f0f;
+  font-family: Arial, sans-serif;
+}
+
+/* ==============================
+   Main Application Layout
+================================= */
+
+.app-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-main {
+  flex: 1;
+}
+
+/* ==============================
+   Navbar
+================================= */
+
+.navbar {
+  background-color: #181818 !important;
+  border-bottom: 1px solid #252525;
+}
+
+.navbar-brand {
+  letter-spacing: 1px;
+}
+
+.nav-link {
+  color: #cccccc !important;
+  transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+  color: #ffc107 !important;
+}
+
+.nav-link.active {
+  color: #ffc107 !important;
+  font-weight: 600;
+}
+
+/* ==============================
+   Featured Hero Section
+================================= */
+
+.featured-hero {
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  background-color: #111111;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.featured-content {
+  max-width: 650px;
+  padding: 100px 0;
+}
+
+.featured-overview {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  max-width: 600px;
+
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+
+  overflow: hidden;
+}
+
+/* .featured-overview {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+  line-clamp: 4;
+  overflow: hidden;
+} */
+
+/* ==============================
+   Movie Cards
+================================= */
+
+.movie-card {
+  overflow: hidden;
+  border-radius: 12px;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.movie-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.5);
+}
+
+.movie-poster {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+}
+
+.movie-card .card-title {
+  min-height: 48px;
+  font-size: 1rem;
+}
+
+/* ==============================
+   Movie Details Page
+================================= */
+
+.movie-backdrop {
+  min-height: 550px;
+  background-size: cover;
+  background-position: center;
+  background-color: #171717;
+  display: flex;
+  align-items: center;
+}
+
+.movie-detail-poster {
+  max-height: 450px;
+  width: auto;
+  object-fit: cover;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* ==============================
+   Footer
+================================= */
+
+.movie-footer {
+  background-color: #080808;
+  border-top: 1px solid #252525;
+}
+
+.footer-links li {
+  margin-bottom: 12px;
+}
+
+.footer-links a {
+  color: #999999;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+  color: #ffc107;
+}
+
+/* ==============================
+   Empty Watchlist
+================================= */
+
+.empty-watchlist {
+  padding: 80px 15px;
+}
+
+.empty-watchlist-icon {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background-color: #252525;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin: auto;
+  font-size: 38px;
+}
+
+/* ==============================
+   Responsive Design
+================================= */
+
+@media (max-width: 991px) {
+  .navbar-nav {
+    padding: 15px 0;
+    align-items: flex-start !important;
+  }
+
+  .navbar-nav .nav-item {
+    width: 100%;
+  }
+
+  .navbar-nav .btn {
+    margin-top: 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  .featured-hero {
+    min-height: 480px;
+    background-position: center;
+  }
+
+  .featured-content {
+    padding: 70px 15px;
+  }
+
+  .featured-content h1 {
+    font-size: 2.2rem;
+  }
+
+  .featured-overview {
+    font-size: 0.95rem;
+  }
+
+  .movie-backdrop {
+    min-height: auto;
+  }
+
+  .movie-detail-poster {
+    max-height: 350px;
+  }
+}
+
+@media (max-width: 576px) {
+  .featured-hero {
+    min-height: 350px;
+  }
+
+  .featured-content {
+    padding: 50px 15px;
+  }
+
+  .featured-content h1 {
+    font-size: 2rem;
+  }
+}
